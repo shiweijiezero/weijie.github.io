@@ -16,7 +16,7 @@
         "Jian Yang",
         "Xiaofang Zhou"
       ],
-      "venue": "Preprint 2026",
+      "venue": "NeurIPS 2026 (CCF A)",
       "selected": 1,
       "award": "",
       "links": {
@@ -40,17 +40,69 @@
       "selected": 1,
       "award": "",
       "links": {
-        "pdf": "https://arxiv.org/pdf/2601.03715",
+        "pdf": "https://aclanthology.org/2026.emnlp-main.1420.pdf",
         "code": "https://github.com/shiweijiezero/R3L"
       }
     },
     {
+      "title": "Zero-Shot Cellular Trajectory Map Matching",
+      "authors": [
+        "Weijie Shi",
+        "Yue Cui",
+        "Hao Chen",
+        "Jiaming Li",
+        "Mengze Li",
+        "Jia Zhu",
+        "Jiajie Xu",
+        "Xiaofang Zhou"
+      ],
+      "venue": "IEEE Transactions on Knowledge and Data Engineering 2026",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2508.06674",
+        "code": "https://github.com/shiweijiezero/zsmm-mapmatching"
+      }
+    },
+    {
+      "title": "Decoupling Consistency and Conflict across MLLM Layers for Fake News Detection",
+      "authors": ["Kai Qian", "Dongjie Xu", "Weijie Shi", "Jiaqi Wang", "Haolun Ma", "Jia Zhu", "Jiajie Xu"],
+      "venue": "Preprint 2026",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2610.36569"}
+    },
+    {
+      "title": "Grounded Credit Assignment in Reinforcement Learning for Multi-Turn Search Agents",
+      "authors": ["Qirui Liu", "Hao Chen", "Yi Wen", "Weijie Shi", "Yao Zhao", "Xianhe Chen", "Hao Zhao", "Xing Tang", "Weihong Luo", "Yuyu Luo"],
+      "venue": "Preprint 2026",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2610.23148"}
+    },
+    {
       "title": "MEDR: Query-Independent Frame Selection via Multi-Signal Event Modeling and Dynamic Rescoring",
-      "authors": ["Xinlei Pu", "Weijie Shi", "Wen Yang", "Yi Cao", "Hao Chen", "Yuanjun Liu", "Wenwei Ding", "Jia Zhu", "Jiajie Xu"],
+      "authors": ["Xinlei Pu", "Weijie Shi", "Wen Yang", "Yi Cao", "Yao Zhao", "Hao Chen", "Yuanjun Liu", "Wenwei Ding", "Jia Zhu", "Jiajie Xu"],
       "venue": "Preprint 2026",
       "selected": 1,
       "award": "",
       "links": {"pdf": "https://arxiv.org/pdf/2608.15058"}
+    },
+    {
+      "title": "SSR3D-LLM: Structured Spatial Reasoning via Latent Steps for Fine-Grained Grounding in Unified 3D-LLMs",
+      "authors": ["Jiawei Li", "Ziyi Liu", "Weijie Shi", "Long Chen", "Jiajie Xu", "Xiaofang Zhou"],
+      "venue": "NeurIPS 2026 (CCF A)",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2605.28490"}
+    },
+    {
+      "title": "Scalable Traffic Signal Control with Shared Policy Framework",
+      "authors": ["Haolun Ma", "Yanchen Zhu", "Zizhuo Xu", "Weijie Shi", "Jiajie Xu", "Lei Li"],
+      "venue": "ICML 2026 (CCF A)",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26az/ma26az.pdf"}
     },
     {
       "title": "RippleKV: Cross-Layer KV Cache Allocation via Perturbation Propagation",
@@ -117,8 +169,35 @@
       "links": {"pdf": "https://aclanthology.org/2026.findings-acl.155.pdf"}
     },
     {
+      "title": "Perception, Understanding and Reasoning: A Multimodal Benchmark for Video Fake News Detection",
+      "authors": [
+        "Cui Yakun",
+        "Peng Qi",
+        "Fushuo Huo",
+        "Hang Du",
+        "Weijie Shi",
+        "Juntao Dai",
+        "Zhenghao Zhu",
+        "Sirui Han"
+      ],
+      "venue": "ACL 2026 (CCF A)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://aclanthology.org/2026.acl-long.2103.pdf"
+      }
+    },
+    {
+      "title": "Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions",
+      "authors": ["Qirui Liu", "Hao Chen", "Weijie Shi", "Jiajie Xu", "Jia Zhu"],
+      "venue": "ACL 2026 Findings (CCF A)",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://aclanthology.org/2026.findings-acl.1498.pdf"}
+    },
+    {
       "title": "Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning",
-      "authors": ["Yanxi Chen", "Weijie Shi", "Yuexiang Xie", "Boyi Hu", "Yaliang Li", "Bolin Ding", "Jingren Zhou"],
+      "authors": ["Yanxi Chen", "Weijie Shi", "Boyi Hu", "Zeyue Zhang", "Zhiwei Wang", "Yuexiang Xie", "Yaliang Li", "Bolin Ding", "Jingren Zhou"],
       "venue": "Preprint 2026",
       "selected": 1,
       "award": "",
@@ -141,23 +220,43 @@
       "links": {"pdf": "https://arxiv.org/pdf/2604.05387"}
     },
     {
+      "title": "E3-Rewrite: Learning to Rewrite SQL for Executability, Equivalence, and Efficiency",
+      "authors": [
+        "Dongjie Xu",
+        "Weijie Shi",
+        "Yue Cui",
+        "Qingzhi Ma",
+        "Wenwen Xia",
+        "Ruiyuan Zhang",
+        "Shimin Di",
+        "Jia Zhu",
+        "Kai Zheng",
+        "Jiajie Xu"
+      ],
+      "venue": "EMNLP 2026 (CCF B)",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://aclanthology.org/2026.emnlp-main.1493.pdf"}
+    },
+    {
       "title": "LoopGuard: Breaking Self-Reinforcing Attention Loops via Dynamic KV Cache Intervention",
       "authors": ["Dongjie Xu", "Hao Wu", "Weijie Shi", "Yue Cui", "Yuanjun Liu", "Jiawei Li", "Haolun Ma", "An Liu", "Jia Zhu", "Jiajie Xu"],
       "venue": "EMNLP 2026 Findings (CCF B)",
       "selected": 1,
       "award": "",
-      "links": {"pdf": "https://arxiv.org/pdf/2604.10044"}
+      "links": {"pdf": "https://aclanthology.org/2026.findings-emnlp.1223.pdf"}
     },
     {
       "title": "ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus",
       "authors": ["Dongjie Xu", "Kai Qian", "Weijie Shi", "Fenglei Jin", "Jiajie Xu"],
       "venue": "EMNLP 2026 Findings (CCF B)",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"pdf": "https://aclanthology.org/2026.findings-emnlp.1793.pdf"}
     },
     {
-      "title": "Head-wise Modality Specialization within MLLMs for Robust Fake News Detection under Missing Modality",
-      "authors": ["Kai Qian", "Weijie Shi", "Jiaqi Wang", "Mengze Li", "Hao Chen", "Yue Cui", "Hanghui Guo", "Ziyi Liu", "Jia Zhu", "Jiajie Xu"],
+      "title": "Decoupling and Regulating Modality Heads for Fake News Detection under Missing Modality",
+      "authors": ["Kai Qian", "Dongjie Xu", "Weijie Shi", "Yezhao Xu", "Jiaqi Wang", "Hanghui Guo", "Mengze Li", "Hao Chen", "Ziyi Liu", "Jiajie Xu"],
       "venue": "Preprint 2026",
       "selected": 1,
       "award": "",
@@ -224,7 +323,8 @@
       ],
       "venue": "EMNLP 2025 (CCF B)",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2504.13227"}
     },
     {
       "title": "Semantic-guided Diverse Decoding for Large Language Model",
@@ -242,7 +342,8 @@
       ],
       "venue": "NeurIPS 2025 (CCF A)",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2506.23601"}
     },
     {
       "title": "LegalReasoner: Step-wised Verification-Correction for Legal Judgment Reasoning",
@@ -260,7 +361,8 @@
       ],
       "venue": "ACL 2025 (CCF A)",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2506.07443"}
     },
     {
       "title": "Making RALM Robust to Irrelevant Contexts via Layer Knowledge Guided Attention",
@@ -279,23 +381,8 @@
       ],
       "venue": "ACL 2025 Findings (CCF A)",
       "selected": 1,
-      "award": ""
-    },
-    {
-      "title": "Zero-Shot Cellular Trajectory Map Matching",
-      "authors": [
-        "Weijie Shi",
-        "Yue Cui",
-        "Hao Chen",
-        "Jiaming Li",
-        "Mengze Li",
-        "Jia Zhu",
-        "Jiajie Xu",
-        "Xiaofang Zhou"
-      ],
-      "venue": "IEEE Transactions on Knowledge and Data Engineering 2026",
-      "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"pdf": "https://aclanthology.org/2025.findings-acl.188.pdf"}
     },
     {
       "title": "Consistent and Invariant Generalization Learning for Short-video Misinformation Detection",
@@ -343,7 +430,8 @@
       ],
       "venue": "ICDE 2023 (CCF A)",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {"code": "https://github.com/shiweijiezero/LHMM"}
     },
     {
       "title": "Trinity-RFT: A General-purpose and Unified Framework for Reinforcement Fine-tuning of Large Language Models",
@@ -429,23 +517,6 @@
       "award": ""
     },
     {
-      "title": "AgentMonitor: A Plug-and-Play Framework for Predictive and Secure Multi-Agent Systems",
-      "authors": [
-        "Chi-Min Chan",
-        "Jianxuan Yu",
-        "Weize Chen",
-        "Chunyang Jiang",
-        "Xinyu Liu",
-        "Weijie Shi",
-        "Zhiyuan Liu",
-        "Wei Xue",
-        "Yike Guo"
-      ],
-      "venue": "Preprint 2024",
-      "selected": 1,
-      "award": ""
-    },
-    {
       "title": "A Multi-Modal Dataset for Teacher Behavior Analysis in Offline Classrooms",
       "authors": [
         "Chenglei Huang",
@@ -460,24 +531,6 @@
         "Zhangze Chen"
       ],
       "venue": "Scientific Data 2025",
-      "selected": 1,
-      "award": ""
-    },
-    {
-      "title": "E3-Rewrite: Learning to Rewrite SQL for Executability, Equivalence, and Efficiency",
-      "authors": [
-        "Dongjie Xu",
-        "Weijie Shi",
-        "Yue Cui",
-        "Qingzhi Ma",
-        "Wenwen Xia",
-        "Ruiyuan Zhang",
-        "Shimin Di",
-        "Jia Zhu",
-        "Kai Zheng",
-        "Jiajie Xu"
-      ],
-      "venue": "EMNLP 2026 (CCF B)",
       "selected": 1,
       "award": ""
     },
@@ -544,25 +597,6 @@
       "award": ""
     },
     {
-      "title": "Perception, Understanding and Reasoning: A Multimodal Benchmark for Video Fake News Detection",
-      "authors": [
-        "Cui Yakun",
-        "Peng Qi",
-        "Fushuo Huo",
-        "Hang Du",
-        "Weijie Shi",
-        "Juntao Dai",
-        "Zhenghao Zhu",
-        "Sirui Han"
-      ],
-      "venue": "ACL 2026 (CCF A)",
-      "links": {
-        "pdf": "https://aclanthology.org/2026.acl-long.2103.pdf"
-      },
-      "selected": 1,
-      "award": ""
-    },
-    {
       "title": "Automatic Failure Attribution and Critical Step Prediction Method for Multi-Agent Systems Based on Causal Inference",
       "authors": [
         "Guoqing Ma",
@@ -593,6 +627,24 @@
       "venue": "Preprint 2025",
       "selected": 1,
       "award": ""
+    },
+    {
+      "title": "AgentMonitor: A Plug-and-Play Framework for Predictive and Secure Multi-Agent Systems",
+      "authors": [
+        "Chi-Min Chan",
+        "Jianxuan Yu",
+        "Weize Chen",
+        "Chunyang Jiang",
+        "Xinyu Liu",
+        "Weijie Shi",
+        "Zhiyuan Liu",
+        "Wei Xue",
+        "Yike Guo"
+      ],
+      "venue": "Preprint 2024",
+      "selected": 1,
+      "award": "",
+      "links": {"pdf": "https://arxiv.org/pdf/2408.14972"}
     }
   ]
 }

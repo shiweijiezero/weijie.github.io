@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Weijie Shi - Academic Homepage">
-    <meta name="keywords" content="Computer Science, Machine Learning, Spatial and Temporal Data, AIGC, Knowledge Graph, Multimodal">
+    <meta name="keywords" content="Recursive Self-Improvement, Large Language Models, Speculative Decoding, Reinforcement Learning, Data Management, Spatial and Temporal Data">
     <meta name="author" content="Weijie Shi">
     <meta property="og:title" content="Weijie Shi - Academic Homepage">
-    <meta property="og:description" content="Research in Machine Learning and Traffic System.">
+    <meta property="og:description" content="Research in Recursive Self-Improvement, Large Language Models, and Inference Systems.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shiweijiezero.github.io/weijie.github.io/">
     <meta name="twitter:card" content="summary">
@@ -24,6 +24,7 @@
             <p>PhD Student (Year 3) • HKUST</p>
             <div class="social-links-header">
                 <a href="https://scholar.google.com/citations?user=8yR2Fd4AAAAJ&hl=zh-CN"><i class="fas fa-graduation-cap"></i>Google Scholar</a>
+                <a href="https://github.com/shiweijiezero"><i class="fab fa-github"></i>GitHub</a>
                 <a href="https://www.zhihu.com/people/tian-qing-71-69/posts"><i class="fab fa-zhihu"></i>Zhihu Blog</a>
                 <a href="mailto:shiweijie0311@foxmail.com"><i class="fas fa-envelope"></i>Email</a>
                 <a href="index_cn.html"><i class="fas fa-language"></i>中文</a>
@@ -41,19 +42,14 @@
 
         <section id="research">
             <h2>Research Interests</h2>
-            <p>My research focuses on <strong>Large Language Models (LLMs), LLM Reasoning, LLM Orchestration Infrastructure, Data Management, Reinforcement Learning, and Spatial-Temporal Data</strong>.</p>
-            <p>I am particularly interested in efficient data management strategies for LLM training and applications, enhancing the reasoning capabilities and reliability of large language models through reinforcement learning and reflection mechanisms, and building orchestration infrastructure for efficient LLM inference and serving. Additionally, I continue to work on spatial-temporal data analytics, particularly in trajectory map matching and related applications in traffic systems.</p>
+            <p>My research focuses on <strong>Recursive Self-Improvement (RSI) for Autonomous Research &amp; Engineering, Large Language Models (LLMs), LLM Reasoning, LLM Inference &amp; Orchestration Infrastructure, Reinforcement Learning, Data Management, and Spatial-Temporal Data</strong>.</p>
+            <p>I am particularly interested in building recursive self-improvement (RSI) frameworks that organize multi-agent teams to automate end-to-end research, experimentation, workflow evolution, and system optimization. My work also covers LLM inference acceleration and orchestration infrastructure (including speculative decoding and heterogeneous cluster serving), enhancing LLM reasoning and agent capabilities through reinforcement learning, and data-centric optimization for LLM training. Additionally, I continue to work on spatial-temporal data analytics, particularly trajectory map matching in traffic systems.</p>
         </section>
 
         <section id="publications">
-            <h2>Publications</h2>
-            <h3 style="margin-top: 1.5rem; margin-bottom: 1rem; font-size: 1.1rem; color: var(--accent-color);">First Author Publications</h3>
+            <h2>First-Author Publications</h2>
             <div id="first-author-publications">
-                <!-- First author publications will be dynamically loaded here -->
-            </div>
-            <h3 style="margin-top: 2rem; margin-bottom: 1rem; font-size: 1.1rem; color: var(--accent-color);">Co-authored Publications</h3>
-            <div id="coauthor-publications">
-                <!-- Co-authored publications will be dynamically loaded here -->
+                <!-- First-author publications will be dynamically loaded here -->
             </div>
         </section>
 
@@ -110,7 +106,8 @@
         <section id="open-source">
             <h2>Open Source Contributions</h2>
             <ul>
-                <li><strong><a href="https://github.com/shiweijiezero/ForeToken">ForeToken</a></strong>: Built generative inference orchestration infrastructure for heterogeneous accelerators</li>
+                <li><strong><a href="https://github.com/shiweijiezero/fore-rsi">ForeRSI</a></strong>: Built a recursive self-improvement (RSI) framework organizing multi-agent teams for autonomous research, workflow evolution, and iterative system optimization</li>
+                <li><strong><a href="https://github.com/shiweijiezero/foretoken">ForeToken</a></strong>: Built RSI-friendly generative inference orchestration infrastructure for heterogeneous accelerators</li>
                 <li><strong><a href="https://github.com/EleutherAI/lm-evaluation-harness">LM-Eval</a></strong> (10.9k stars): Contributed large language model evaluation code</li>
                 <li><strong><a href="https://github.com/modelscope/data-juicer">data-juicer</a></strong> (5.6k stars): Contributed fine-tuning data processing code</li>
                 <li><strong><a href="https://github.com/PhoebusSi/Alpaca-CoT">Alpaca-CoT</a></strong> (2.8k stars): Contributed Baichuan fine-tuning and deployment code</li>
@@ -123,16 +120,60 @@
 
             <div class="project-item">
                 <div class="project-header">
-                    <strong>HKUST-MetaX - Big Data Management (Principal Investigator)</strong>
-                    <span class="project-year">Sep 2024 - Oct 2025</span>
+                    <strong>HKUST-MetaX - Recursive Self-Improvement (RSI) for LLM Inference (Principal Investigator)</strong>
+                    <span class="project-year">Oct 2026 - Present</span>
                 </div>
                 <ul>
-                    <li>Designed domain impact-aware data sampling algorithm</li>
-                    <li>Proposed gradient clustering algorithm to repartition training data for intra-domain consistency, using proxy language models and random projection for dimension reduction to reduce computational overhead</li>
-                    <li>Designed and derived Fisher Information Matrix (FIM)-guided metrics to accurately measure domain data impact on downstream tasks, quantifying how domain data affects model output distribution with theoretical guarantees</li>
-                    <li>Combined FIM-guided domain impact assessment with loss learning trajectory to determine optimal sampling ratios, considering marginal benefits</li>
-                    <li>Experiments showed 3.4% average performance improvement while maintaining high training efficiency</li>
-                    <li>Designed semantic diversity sampling algorithm to improve Best-of-N efficiency curve and enhance GRPO exploration efficiency</li>
+                    <li>Investigating online RSI for low-cost cluster configuration adaptation across vLLM/SGLang and MetaX GPUs, combining performance modeling with profiling-guided feedback search over parallelism, batching, KV cache, and speculative decoding parameters</li>
+                    <li>Investigating offline RSI with role-specialized multi-agent teams (ForeRSI / ForeToken) to autonomously profile bottlenecks, implement and verify kernel, operator, and scheduling optimizations, and accumulate reusable code and domain knowledge</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <strong>HKUST-MetaX - Multi-Draft Collaborative Speculative Decoding for LLM Inference (Principal Investigator)</strong>
+                    <span class="project-year">Oct 2026 - Present</span>
+                </div>
+                <ul>
+                    <li>Researching adaptive draft selection and routing across heterogeneous drafters and MTP heads based on task characteristics, context length, candidate confidence, and runtime load</li>
+                    <li>Designing multi-draft candidate collaboration via deduplication, confidence calibration, shared-prefix merging, and compact trie/tree construction for lossless single-pass parallel verification by the target LLM</li>
+                    <li>Building an end-to-end serving and evaluation prototype across QA, code generation, and mathematical reasoning workloads to improve average acceptance length and throughput stability</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <strong>HKUST-MetaX - MTP Speculative Decoding for LLM Inference Acceleration (Principal Investigator)</strong>
+                    <span class="project-year">Oct 2025 - Oct 2026</span>
+                </div>
+                <ul>
+                    <li>Proposed block-iterative speculative decoding (SpecBlock, NeurIPS 2026), integrating layer-wise hidden-state shift, cross-block hidden-state inheritance, co-trained rank-head dynamic tree drafting, and valid-prefix training</li>
+                    <li>Designed cost-aware serving-time online adaptation utilizing target-model verification feedback to adapt selectively under query distribution shifts</li>
+                    <li>Improved mean inference speedup by 8%-13% over EAGLE-3 (11%-19% with online adaptation) at 44%-52% drafting cost, and achieved 14.4%-16.4% average throughput gains on MetaX C500 GPUs</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <strong>HKUST-MetaX - Data Preprocessing &amp; Diverse Synthetic Data Generation for LLMs (Principal Investigator)</strong>
+                    <span class="project-year">Sep 2024 - June 2025</span>
+                </div>
+                <ul>
+                    <li>Proposed Semantic-guided Diverse Decoding (SemDiD, NeurIPS 2025), operating directly in semantic embedding space via orthogonal directional guidance, dynamic inter-group repulsion, and position-debiased probability evaluation</li>
+                    <li>Formulated an adaptive quality-diversity harmonic optimization framework with dynamic multi-step lookahead for plug-and-play deployment across mainstream LLM architectures</li>
+                    <li>Improved Best-of-N coverage by 1.4%-5.2% and accelerated RLHF/GRPO training convergence by 15% with up to 2.1% accuracy improvement</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <strong>HKUST-MetaX - Data Quality Assessment &amp; Dynamic Data Mixture for LLM Training (Principal Investigator)</strong>
+                    <span class="project-year">Sep 2024 - June 2025</span>
+                </div>
+                <ul>
+                    <li>Proposed Domain Impact-aware Data Sampling (DIDS, EMNLP 2025) for dynamic multi-domain data mixture optimization in LLM training</li>
+                    <li>Designed gradient clustering with proxy language models and random projection to repartition training data for intra-domain learning consistency at low computational overhead</li>
+                    <li>Derived Fisher Information Matrix (FIM)-guided domain impact metrics with theoretical guarantees and combined them with loss trajectory modeling under diminishing marginal returns, achieving a 3.4% average downstream performance improvement</li>
                 </ul>
             </div>
 
@@ -244,6 +285,13 @@
                 <li>Slightly understanding of tools: Pytorch Lightning, Scala, Spark, Docker.</li>
                 <li>Used tools: Docker, Neo4j, C++, Java, Tensorflow, Keras, C#, Vue, Tornado/Flask, Bash.</li>
             </ul>
+        </section>
+
+        <section id="coauthored-publications">
+            <h2>Co-authored Publications</h2>
+            <div id="coauthor-publications">
+                <!-- Co-authored publications will be dynamically loaded here -->
+            </div>
         </section>
     </main>
 
